@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Douglas Tertuliano</h1>
 <h3 align="center">A passionate software developer from Brazil</h3>
 
-- 🔭 I’m currently working on ClearSale
+- 🔭 I’m currently working on Serasa Experian
 
 - 👨‍💻Here´s my website [douglasjtds.github.io](https://douglasjtds.github.io/)
 
