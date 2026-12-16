@@ -1,6 +1,6 @@
 # Hi, I'm Douglas
 
-Fullstack developer from Brazil with 8 years of experience building software for banks, fintechs and e-commerce. I work mostly with TypeScript (React, Next.js, Node.js) on top of a solid .NET background, and I build AI-first: Claude Code is part of how I design, write and review code.
+Fullstack Software Engineer from Brazil with 8 years of experience building software for banks, fintechs and e-commerce. I work mostly with TypeScript (React, Next.js, Node.js) on top of a solid .NET background, and I build AI-first: Claude Code is part of how I design, write and review code.
 
 **Open to remote roles.**
 
